@@ -1,0 +1,40 @@
+Database initialized
+Application startup complete
+INFO:     127.0.0.1:64310 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57838 - "OPTIONS /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57756 - "OPTIONS /api/chat HTTP/1.1" 200 OK
+[Intent] LLM classified as: log_interaction
+INFO:     127.0.0.1:57756 - "POST /api/chat HTTP/1.1" 200 OK
+[Intent] LLM classified as: log_interaction
+INFO:     127.0.0.1:59243 - "POST /api/chat HTTP/1.1" 200 OK
+[Intent] LLM classified as: edit_interaction
+Updated sentiment: Negative
+Updated hcp_name: Dr. john
+Successfully updated: sentiment, hcp_name
+INFO:     127.0.0.1:59959 - "POST /api/chat HTTP/1.1" 200 OK
+[Intent] LLM classified as: clear_form
+INFO:     127.0.0.1:61955 - "POST /api/chat HTTP/1.1" 200 OK
+[Intent] LLM classified as: log_interaction
+INFO:     127.0.0.1:55690 - "POST /api/chat HTTP/1.1" 200 OK
+[Intent] LLM classified as: log_interaction
+INFO:     127.0.0.1:54305 - "POST /api/chat HTTP/1.1" 200 OK
+[Intent] LLM classified as: edit_interaction
+Updated interaction_date: 2026-05-25
+Successfully updated: interaction_date
+INFO:     127.0.0.1:54206 - "POST /api/chat HTTP/1.1" 200 OK
+[Intent] LLM classified as: summarize_interaction
+INFO:     127.0.0.1:59826 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53866 - "OPTIONS /api/chat HTTP/1.1" 200 OK
+[Intent] LLM classified as: log_interaction
+INFO:     127.0.0.1:53866 - "POST /api/chat HTTP/1.1" 200 OK
+[Intent] LLM classified as: edit_interaction
+Updated sentiment: Negative
+Updated hcp_name: Dr. John
+Successfully updated: sentiment, hcp_name
+INFO:     127.0.0.1:54102 - "POST /api/chat HTTP/1.1" 200 OK
+[Intent] LLM classified as: summarize_interaction
+INFO:     127.0.0.1:56696 - "POST /api/chat HTTP/1.1" 200 OK
+[Intent] LLM classified as: save_interaction
+INFO:     127.0.0.1:62656 - "POST /api/chat HTTP/1.1" 200 OK
+[Intent] LLM classified as: clear_form
+INFO:     127.0.0.1:53005 - "POST /api/chat HTTP/1.1" 200 OK
